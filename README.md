@@ -137,8 +137,6 @@ I build products end to end: from the **firmware on a microcontroller board** to
 
 **IoT**
 <p>
-  <img src="https://skillicons.dev/icons?i=arduino&perline=9" />
-  <br/>
   <img src="https://img.shields.io/badge/Microcontrollers-E7352C?style=for-the-badge&logo=arduino&logoColor=white" />
   <img src="https://img.shields.io/badge/Embedded_C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
   <img src="https://img.shields.io/badge/MQTT-660066?style=for-the-badge&logo=mqtt&logoColor=white" />
