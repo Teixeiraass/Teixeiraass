@@ -69,18 +69,16 @@ I build products end to end: from the **firmware on a microcontroller board** to
   <tr>
     <td width="50%" valign="top">
       <h3>📈 TokThreads</h3>
-      <p>Market intelligence for TikTok Shop: a Go platform that collects, enriches and analyzes products, creators and stores to find what is selling and why.</p>
+      <p>Market intelligence SaaS for TikTok Shop: a Go API that collects, enriches and analyzes products, creators and stores to show what is selling and why, with plans, billing and a referral program on top.</p>
       <ul>
-        <li>Automated data collection pipelines with headless browsers</li>
-        <li>Historical metrics, trend tracking and enriched catalogs</li>
-        <li>AI-assisted insights on top of the collected data</li>
+        <li>Automated data collection pipelines with headless browsers, queues and scheduled jobs</li>
+        <li>Historical metrics, trend tracking and AI-assisted insights</li>
+        <li>Subscriptions with recurring billing, referral coupons, commissions and a wallet</li>
+        <li>Unit, integration and end-to-end tests with 90%+ coverage on the critical packages</li>
       </ul>
       <p>
         <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" />
-        <img src="https://img.shields.io/badge/Goravel-1E293B?style=flat-square&logo=go&logoColor=white" />
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
-        <img src="https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white" />
-        <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
       </p>
       <sub>🔒 Private / company project</sub>
     </td>
@@ -154,7 +152,7 @@ I build products end to end: from the **firmware on a microcontroller board** to
 ## 🔭 Right now
 
 - 🌱 Taking **Ground Guard** to production: signed OTA updates, secure MQTT and a full test pyramid
-- 📈 Building data pipelines and AI features for **TokThreads**
+- 📈 Building data pipelines, billing and AI features for **TokThreads**
 - 🧠 Going deeper into **distributed systems in Go** and **AI integrations**
 - 📱 Shipping polished **Flutter** experiences for iOS and Android
 
