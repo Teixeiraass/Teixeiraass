@@ -98,6 +98,24 @@ I build products end to end: from the **firmware on a microcontroller board** to
       <sub>🔒 Private / company project</sub>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3>🛴 LetsGo</h3>
+      <p>Micromobility platform for shared e-scooters: a back-office web app and a PHP API that run day-to-day operations of the fleet, stations, riders and the field team across multiple cities.</p>
+      <ul>
+        <li>Trip heatmaps by origin and destination, plus a top-stations ranking over Google Maps</li>
+        <li>Operations BI dashboard: trips, plans, vouchers and sales by promoter</li>
+        <li>Scheduled and recurring push campaigns with audience targeting by city and age</li>
+        <li>Fleet, station and field-team management with location history</li>
+      </ul>
+      <p>
+        <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" />
+        <img src="https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white" />
+        <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" />
+      </p>
+      <sub>🔒 Private / company project</sub>
+    </td>
+  </tr>
 </table>
 
 ---
@@ -153,6 +171,7 @@ I build products end to end: from the **firmware on a microcontroller board** to
 
 - 🌱 Taking **Ground Guard** to production: signed OTA updates, secure MQTT and a full test pyramid
 - 📈 Building data pipelines, billing and AI features for **TokThreads**
+- 🛴 Building operations, analytics and engagement features for **LetsGo**
 - 🧠 Going deeper into **distributed systems in Go** and **AI integrations**
 - 📱 Shipping polished **Flutter** experiences for iOS and Android
 
